@@ -1,0 +1,12 @@
+degree, original L, order length b, padded coefficient bits
+4 35 15 36
+8 61 61 136
+16 111 246 528
+32 209 1011 2080
+64 403 4081 8256
+128 789 16300 32896
+256 1559 65458 131328
+512 3097 261750 524800
+Basis release {'trees': 13760, 'basis orders': 127407, 'threshold trials': 995145, 'matroids': 48, 'release pairs': 8895}
+Greedy gain sizes [(1, 5364), (2, 568), (3, 388), (4, 251), (5, 126), (6, 43), (7, 8)]
+PASS

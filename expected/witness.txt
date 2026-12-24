@@ -1,0 +1,9 @@
+Fields 2,3,5,7 agree on all 128 gains, dual cap 4.
+  restart=True: [('ab', 1), ('kc', 2), ('d', 3)], |W|=5
+  restart=False: [('ab', 1), ('cd', 2), ('uv', 3)], |W|=6
+  (restart size, single-pass size, same set) over 5040 orders: [((5, 5, True), 1728), ((5, 6, False), 480), ((6, 6, False), 528), ((6, 6, True), 2304)]
+Fields 2,3,5,7 agree on all 512 gains, dual cap 3.
+  restart=True: [('ab', 1), ('kc', 2), ('d', 3)], |W|=5
+  restart=False: [('ab', 1), ('cd', 2), ('uv', 3)], |W|=6
+  (restart size, single-pass size, same set) over 362880 orders: [((5, 5, True), 90720), ((5, 6, False), 30240), ((6, 5, False), 15552), ((6, 6, False), 88128), ((6, 6, True), 138240)]
+PASS

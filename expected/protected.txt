@@ -1,0 +1,17 @@
+F2 sibling direction 1: root 162 -> 82, deletion batches 6
+  {'gains': 121, 'tree checks': 245, 'own extra': 15, 'zero cuts': 34, 'positive cuts': 26, 'opposite sign detected': 0, 'multiple deleted pieces': 20, 'surjections': 8, 'inherited only': 1}
+F2 sibling direction -1: root 162 -> 82, deletion batches 6
+  {'gains': 121, 'tree checks': 245, 'own extra': 15, 'zero cuts': 34, 'positive cuts': 26, 'opposite sign detected': 0, 'multiple deleted pieces': 20, 'surjections': 8, 'inherited only': 1}
+F3 sibling direction 1: root 162 -> 82, deletion batches 6
+  {'gains': 121, 'tree checks': 245, 'own extra': 15, 'zero cuts': 34, 'positive cuts': 26, 'opposite sign detected': 54, 'multiple deleted pieces': 20, 'surjections': 8, 'inherited only': 1}
+F3 sibling direction -1: root 162 -> 82, deletion batches 6
+  {'gains': 121, 'tree checks': 245, 'own extra': 15, 'zero cuts': 34, 'positive cuts': 26, 'opposite sign detected': 54, 'multiple deleted pieces': 20, 'surjections': 8, 'inherited only': 1}
+F5 sibling direction 1: root 162 -> 82, deletion batches 6
+  {'gains': 121, 'tree checks': 245, 'own extra': 15, 'zero cuts': 34, 'positive cuts': 26, 'opposite sign detected': 54, 'multiple deleted pieces': 20, 'surjections': 8, 'inherited only': 1}
+F5 sibling direction -1: root 162 -> 82, deletion batches 6
+  {'gains': 121, 'tree checks': 245, 'own extra': 15, 'zero cuts': 34, 'positive cuts': 26, 'opposite sign detected': 54, 'multiple deleted pieces': 20, 'surjections': 8, 'inherited only': 1}
+F7 sibling direction 1: root 162 -> 82, deletion batches 6
+  {'gains': 121, 'tree checks': 245, 'own extra': 15, 'zero cuts': 34, 'positive cuts': 26, 'opposite sign detected': 54, 'multiple deleted pieces': 20, 'surjections': 8, 'inherited only': 1}
+F7 sibling direction -1: root 162 -> 82, deletion batches 6
+  {'gains': 121, 'tree checks': 245, 'own extra': 15, 'zero cuts': 34, 'positive cuts': 26, 'opposite sign detected': 54, 'multiple deleted pieces': 20, 'surjections': 8, 'inherited only': 1}
+PASS

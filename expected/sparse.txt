@@ -1,0 +1,21 @@
+Prefix tests, all binary 3-row multisets through n=6: {'matrices': 3003, 'bases': 15001, 'thresholds': 39788, 'successes': 154420, 'circuit failures': 8596, 'later failures': 112}
+K4: 3-connected, fundamental C4 loses connectivity and has dual U(1,4)
+Syntax f 0 unfiltered 1 prefix s=3 1
+Syntax f 1 unfiltered 6 prefix s=3 6
+Syntax f 2 unfiltered 31 prefix s=3 31
+Syntax f 3 unfiltered 332 prefix s=3 313
+m 2 triangulated False D(J) 1 actual admissions f=0..3 [0, 1, 10, 43]
+m 3 triangulated False D(J) 3 actual admissions f=0..3 [0, 0, 0, 70]
+m 4 triangulated False D(J) 3 actual admissions f=0..3 [0, 0, 0, 11]
+m 4 triangulated True D(J) 4 actual admissions f=0..3 [0, 0, 0, 0]
+At f=4 an admitted root passes the prefix test and a child fails in isolation
+Trial 0 pretests passing D<=a [] table memberships 0 distinct 0
+Trial 1 pretests passing D<=a [4] table memberships 4 distinct 1
+Trial 2 pretests passing D<=a [4] table memberships 44 distinct 10
+Trial 3 pretests passing D<=a [0, 1, 3, 4] table memberships 540 distinct 116
+Cutoffs for these table inputs at h=8,16,24,32,40: [1, 1, 1, 2, 2]
+Actual common-class case, beta (1, 1, 1, 1) cutoff 1, assignments 16 admissible permutations 32 failures ignoring admission 8
+Actual common-class case, beta (2, 1, 1, 1) cutoff 1, assignments 16 admissible permutations 32 failures ignoring admission 0
+Actual common-class case, beta (1, 2, 1, 1) cutoff 1, assignments 16 admissible permutations 32 failures ignoring admission 8
+66 labels, 31 feasible ordered boundaries collapse to one if the boundary is removed
+PASS

@@ -1,0 +1,14 @@
+Signed bound: exact constant inequalities, rounded failure sum q=2..1000, direct factorial, binomial and tail checks q=2..20
+D 2 coloured trees 42 scrambled clusters with >=2 tests 24 families 64 YES, 64 NO, all recovered
+D 4 coloured trees 11316 scrambled clusters with >=2 tests 120 families 64 YES, 64 NO, all recovered
+Subdivided cycle edges only, D 4 girth 9 with 1 or 2 chords
+Subdivided cycle edges only, D 8 girth 17 with 1 or 2 chords
+Subdivided cycle edges only, D 16 girth 33 with 1 or 2 chords
+q 2 field 3 cycle 3 all block unions 8 independent q-sets tested 36
+q 3 field 5 cycle 4 all block unions 16 independent q-sets tested 1140
+q 4 field 7 cycle 5 all block unions 32 independent q-sets tested 52360
+q 4 field 8 cycle 5 all block unions 32 independent q-sets tested 52360
+q 3 field Q cycle 4 all block unions 16 independent q-sets tested 1140
+q 5 field Q cycle 6 all block unions 64 independent q-sets tested 0
+q=3 triangle fails independence. Lifted C4 at q=2 over F3: 2047 unordered nontrivial cuts, depth 4
+PASS
